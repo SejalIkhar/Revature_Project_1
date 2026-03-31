@@ -1,0 +1,16 @@
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.dbmdl
+*.log
+*.pdb
+*.exe
+*.dll
+*.appx
+*.appxupload
+*.nupkg
+*.snupkg
+.env

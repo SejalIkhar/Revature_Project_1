@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Lead Management System.Data/Lead Management System.Data.csproj" />
+  <Project Path="LeadManagementSystem.Business/LeadManagementSystem.Business.csproj" />
+  <Project Path="LeadManagementSystem.ConsoleApp/LeadManagementSystem.ConsoleApp.csproj" />
+</Solution>
